@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find .idea -type f -name \"*.iml\" -o -name \"*.xml\" -o -name \"*.json\" 2>/dev/null | head -20)"
+    ]
+  }
+}
